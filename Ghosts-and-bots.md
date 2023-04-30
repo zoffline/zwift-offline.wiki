@@ -22,6 +22,8 @@ Create a file ``enable_bots.txt`` inside the ``storage`` folder to load ghosts a
 
 Bots will keep riding around regardless of where you start riding.
 
+Optionally, enable_bots.txt can contain a multiplier value (be careful, if the resulting number of bots is too high, it may cause performance issues or not work at all).
+
 If you want some random bots, download [bots.zip](https://github.com/zoffline/zwift-offline/releases/download/zoffline_helper/bots.zip) and extract the ``bots`` folder to the ``storage`` folder.
 
 The name, gender and nationality of the bots are defined in the file [bot.txt](https://github.com/zoffline/zwift-offline/blob/master/bot.txt). Country is the [ISO 3166-1 numeric](https://en.wikipedia.org/wiki/ISO_3166-1_numeric) code.
