@@ -14,7 +14,7 @@ Create a file ``enable_bots.txt`` inside the ``storage`` folder to load ghosts a
 
 Optionally, ``enable_bots.txt`` can contain a multiplier value (be careful, if the resulting number of bots is too high, it may cause performance issues or not work at all).
 
-If you want some random bots, download [bots.zip](https://github.com/zoffline/zwift-offline/releases/download/zoffline_helper/bots.zip) and extract the ``bots`` folder to the ``storage`` folder.
+If you want some random bots, download [zoffline-bots-main.zip](https://github.com/oldnapalm/zoffline-bots/archive/refs/heads/main.zip) and extract the ``bots`` folder to your ``storage`` folder.
 
 ## Demo
 
