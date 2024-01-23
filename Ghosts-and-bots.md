@@ -6,7 +6,7 @@ If you are running Zwift on Android, create a file ``enable_ghosts.txt`` inside 
 
 When you save an activity, the ghost will be saved in ``storage/<player_id>/ghosts/<world>/<route>``. Next time you ride the same route, the ghost will be loaded.
 
-Type ``/regroup`` in chat to regroup the ghosts.
+Type ``.regroup`` in chat to regroup the ghosts.
 
 ## Bots
 
